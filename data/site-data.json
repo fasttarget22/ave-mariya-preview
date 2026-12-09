@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T21:30:19.553Z",
+  "updatedAt": "2026-12-09T22:25:50.511Z",
   "settings": {
     "siteUrl": "",
     "allowIndexing": false,
@@ -12,6 +12,15 @@
       "ta": ""
     },
     "businessHours": {
+      "en": "",
+      "ta": ""
+    }
+  },
+  "commerce": {
+    "ordersEnabled": false,
+    "regions": [],
+    "pickupLocations": [],
+    "bankInstructions": {
       "en": "",
       "ta": ""
     }
