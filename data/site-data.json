@@ -1,0 +1,1956 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-09T21:28:49.692Z",
+  "settings": {
+    "siteUrl": "",
+    "allowIndexing": false,
+    "showSampleProducts": true,
+    "previewBanner": true,
+    "email": "",
+    "address": {
+      "en": "",
+      "ta": ""
+    },
+    "businessHours": {
+      "en": "",
+      "ta": ""
+    }
+  },
+  "contacts": {
+    "air-travels": {
+      "label": {
+        "en": "Ave Mariya Air Travels",
+        "ta": "ஏவ் மரியா ஏர் டிராவல்ஸ்"
+      },
+      "countryCode": "91",
+      "number": "9750975915",
+      "whatsapp": true,
+      "confirmed": true,
+      "note": "From poster. Owner confirmed +91 and WhatsApp (2026-12-09)."
+    },
+    "dates-nuts": {
+      "label": {
+        "en": "Dubai Dates & Nuts",
+        "ta": "துபாய் பேரீச்சை & பருப்புகள்"
+      },
+      "countryCode": "91",
+      "number": "7639742759",
+      "whatsapp": true,
+      "confirmed": true,
+      "note": "From poster. Shared with One Gram Gold Jewellery. Owner confirmed +91 and WhatsApp (2026-12-09)."
+    },
+    "jewellery": {
+      "label": {
+        "en": "One Gram Gold Jewellery",
+        "ta": "ஒரு கிராம் தங்க நகைகள்"
+      },
+      "countryCode": "91",
+      "number": "7639742759",
+      "whatsapp": true,
+      "confirmed": true,
+      "note": "From poster. Shared with Dubai Dates & Nuts. Owner confirmed +91 and WhatsApp (2026-12-09)."
+    },
+    "robotic-massage": {
+      "label": {
+        "en": "Robotic Massage",
+        "ta": "ரோபோடிக் மசாஜ்"
+      },
+      "countryCode": "91",
+      "number": "9043542759",
+      "whatsapp": true,
+      "confirmed": true,
+      "note": "From poster. Owner confirmed +91 and WhatsApp (2026-12-09)."
+    },
+    "ladies-collection": {
+      "label": {
+        "en": "Ladies Collection",
+        "ta": "மகளிர் ஆடை சேகரிப்பு"
+      },
+      "countryCode": "91",
+      "number": "9750975915",
+      "whatsapp": true,
+      "confirmed": true,
+      "note": "From poster. Shared with Air Travels. Owner confirmed +91 and WhatsApp (2026-12-09)."
+    },
+    "surprise-happier": {
+      "label": {
+        "en": "Ave Mariya Surprise Happier",
+        "ta": "ஏவ் மரியா சர்ப்ரைஸ் ஹேப்பியர்"
+      },
+      "countryCode": "971",
+      "number": "555844689",
+      "whatsapp": true,
+      "confirmed": false,
+      "note": "Uses the UAE contact (+971 55 584 4689) because the poster gives Surprise Happier no number of its own. Set a dedicated number here if one is added."
+    },
+    "uae-poster": {
+      "label": {
+        "en": "UAE contact (service & booking)",
+        "ta": "அமீரக தொடர்பு (சேவை & முன்பதிவு)"
+      },
+      "countryCode": "971",
+      "number": "555844689",
+      "whatsapp": true,
+      "confirmed": true,
+      "note": "Exactly as printed on the poster: +971 555844689. Owner confirmed as the UAE contact (2026-12-09)."
+    }
+  },
+  "divisions": [
+    {
+      "id": "air-travels",
+      "name": {
+        "en": "Ave Mariya Air Travels",
+        "ta": "ஏவ் மரியா ஏர் டிராவல்ஸ்"
+      },
+      "tagline": {
+        "en": "Ticketing & Booking",
+        "ta": "டிக்கெட் & முன்பதிவு"
+      },
+      "description": {
+        "en": "Flight ticket enquiries for domestic and international travel. Share your plans and our team will get back to you with options and a quotation.",
+        "ta": "உள்நாட்டு மற்றும் வெளிநாட்டு விமானப் பயணங்களுக்கான டிக்கெட் விசாரணைகள். உங்கள் பயணத் திட்டத்தைப் பகிருங்கள்; எங்கள் குழு விருப்பங்களுடனும் விலைப்பட்டியலுடனும் உங்களைத் தொடர்பு கொள்ளும்."
+      },
+      "image": "/images/divisions/air-travels-960.webp",
+      "imageAlt": {
+        "en": "Aircraft with passport and travel luggage",
+        "ta": "பாஸ்போர்ட் மற்றும் பயணப் பைகளுடன் விமானம்"
+      },
+      "contactKey": "air-travels",
+      "enabled": true
+    },
+    {
+      "id": "dates-nuts",
+      "name": {
+        "en": "Dubai Dates & Nuts",
+        "ta": "துபாய் பேரீச்சை & பருப்புகள்"
+      },
+      "tagline": {
+        "en": "Premium Quality",
+        "ta": "உயர்தரம்"
+      },
+      "description": {
+        "en": "Dates, nuts and dry fruits for everyday enjoyment and gifting. Browse the collection and send your order enquiry on WhatsApp.",
+        "ta": "அன்றாட சுவைக்கும் பரிசளிப்பதற்கும் பேரீச்சை, பருப்புகள் மற்றும் உலர் பழங்கள். தொகுப்பைப் பார்த்து வாட்ஸ்அப்பில் ஆர்டர் விசாரணையை அனுப்புங்கள்."
+      },
+      "image": "/images/divisions/dates-nuts-960.webp",
+      "imageAlt": {
+        "en": "Basket of dates, almonds and pistachios",
+        "ta": "பேரீச்சை, பாதாம், பிஸ்தா நிறைந்த கூடை"
+      },
+      "contactKey": "dates-nuts",
+      "enabled": true
+    },
+    {
+      "id": "jewellery",
+      "name": {
+        "en": "One Gram Gold Jewellery",
+        "ta": "ஒரு கிராம் தங்க நகைகள்"
+      },
+      "tagline": {
+        "en": "Elegant Designs",
+        "ta": "நேர்த்தியான வடிவமைப்புகள்"
+      },
+      "description": {
+        "en": "One gram gold jewellery for festivals, weddings and everyday style. One gram gold jewellery is gold-plated or gold-covered jewellery — it is not solid gold. Material and plating details are shown for each piece once verified.",
+        "ta": "பண்டிகை, திருமணம் மற்றும் அன்றாட அலங்காரத்திற்கான ஒரு கிராம் தங்க நகைகள். ஒரு கிராம் தங்க நகைகள் தங்க முலாம் பூசப்பட்டவை — இவை சுத்த தங்கம் அல்ல. ஒவ்வொரு நகையின் உலோகம் மற்றும் முலாம் விவரங்கள் உறுதிசெய்யப்பட்ட பின் காட்டப்படும்."
+      },
+      "image": "/images/divisions/jewellery-960.webp",
+      "imageAlt": {
+        "en": "Gold-coloured necklaces and bangles on display",
+        "ta": "காட்சிக்கு வைக்கப்பட்ட தங்க நிற நெக்லஸ் மற்றும் வளையல்கள்"
+      },
+      "contactKey": "jewellery",
+      "enabled": true
+    },
+    {
+      "id": "robotic-massage",
+      "name": {
+        "en": "Robotic Massage",
+        "ta": "ரோபோடிக் மசாஜ்"
+      },
+      "tagline": {
+        "en": "Health & Wellness",
+        "ta": "ஆரோக்கியம் & நலவாழ்வு"
+      },
+      "description": {
+        "en": "Relax in an automated massage chair session. Send an appointment request with your preferred date and time; our team will confirm availability.",
+        "ta": "தானியங்கி மசாஜ் நாற்காலி அமர்வில் ஓய்வெடுங்கள். விரும்பும் தேதி மற்றும் நேரத்துடன் முன்பதிவு கோரிக்கையை அனுப்புங்கள்; எங்கள் குழு கிடைக்கும் நேரத்தை உறுதிப்படுத்தும்."
+      },
+      "image": "/images/divisions/robotic-massage-960.webp",
+      "imageAlt": {
+        "en": "Modern robotic massage chair",
+        "ta": "நவீன ரோபோடிக் மசாஜ் நாற்காலி"
+      },
+      "contactKey": "robotic-massage",
+      "enabled": true
+    },
+    {
+      "id": "ladies-collection",
+      "name": {
+        "en": "Ladies Collection",
+        "ta": "மகளிர் ஆடை சேகரிப்பு"
+      },
+      "tagline": {
+        "en": "Fashion & Style",
+        "ta": "ஃபேஷன் & ஸ்டைல்"
+      },
+      "description": {
+        "en": "Women's fashion including sarees, ethnic wear and accessories. Save favourites, check sizes and send your enquiry on WhatsApp.",
+        "ta": "புடவைகள், பாரம்பரிய உடைகள் மற்றும் அணிகலன்கள் உள்ளிட்ட மகளிர் ஃபேஷன். பிடித்தவற்றைச் சேமித்து, அளவுகளைப் பார்த்து, வாட்ஸ்அப்பில் விசாரணை அனுப்புங்கள்."
+      },
+      "image": "/images/divisions/ladies-collection-960.webp",
+      "imageAlt": {
+        "en": "Colourful sarees and handbags",
+        "ta": "வண்ணமயமான புடவைகள் மற்றும் கைப்பைகள்"
+      },
+      "contactKey": "ladies-collection",
+      "enabled": true
+    },
+    {
+      "id": "surprise-happier",
+      "name": {
+        "en": "Ave Mariya Surprise Happier",
+        "ta": "ஏவ் மரியா சர்ப்ரைஸ் ஹேப்பியர்"
+      },
+      "tagline": {
+        "en": "Birthday · Anniversary · Special Occasions",
+        "ta": "பிறந்தநாள் · திருமண நாள் · சிறப்பு நிகழ்வுகள்"
+      },
+      "description": {
+        "en": "Living abroad? Plan a surprise for your loved ones in Pudukkottai District. Tell us the occasion, date and your ideas, and our team will contact you to discuss what can be arranged.",
+        "ta": "வெளிநாட்டில் வசிக்கிறீர்களா? புதுக்கோட்டை மாவட்டத்தில் உள்ள உங்கள் அன்புக்குரியவர்களுக்கு ஒரு இன்ப அதிர்ச்சியைத் திட்டமிடுங்கள். நிகழ்வு, தேதி மற்றும் உங்கள் யோசனைகளைத் தெரிவியுங்கள்; என்ன ஏற்பாடு செய்ய முடியும் என்பதைப் பற்றி எங்கள் குழு உங்களைத் தொடர்பு கொள்ளும்."
+      },
+      "image": "/images/divisions/surprise-happier-960.webp",
+      "imageAlt": {
+        "en": "Celebration cake with candles, flowers and gifts",
+        "ta": "மெழுகுவர்த்தியுடன் கேக், பூக்கள் மற்றும் பரிசுகள்"
+      },
+      "contactKey": "surprise-happier",
+      "enabled": true
+    }
+  ],
+  "categories": [
+    {
+      "id": "dates",
+      "division": "dates-nuts",
+      "name": {
+        "en": "Dates",
+        "ta": "பேரீச்சை"
+      },
+      "confirmed": false,
+      "order": 1
+    },
+    {
+      "id": "almonds",
+      "division": "dates-nuts",
+      "name": {
+        "en": "Almonds",
+        "ta": "பாதாம்"
+      },
+      "confirmed": false,
+      "order": 2
+    },
+    {
+      "id": "pistachios",
+      "division": "dates-nuts",
+      "name": {
+        "en": "Pistachios",
+        "ta": "பிஸ்தா"
+      },
+      "confirmed": false,
+      "order": 3
+    },
+    {
+      "id": "cashews",
+      "division": "dates-nuts",
+      "name": {
+        "en": "Cashews",
+        "ta": "முந்திரி"
+      },
+      "confirmed": false,
+      "order": 4
+    },
+    {
+      "id": "walnuts",
+      "division": "dates-nuts",
+      "name": {
+        "en": "Walnuts",
+        "ta": "வால்நட்"
+      },
+      "confirmed": false,
+      "order": 5
+    },
+    {
+      "id": "mixed-nuts",
+      "division": "dates-nuts",
+      "name": {
+        "en": "Mixed Nuts",
+        "ta": "கலப்பு பருப்புகள்"
+      },
+      "confirmed": false,
+      "order": 6
+    },
+    {
+      "id": "dry-fruits",
+      "division": "dates-nuts",
+      "name": {
+        "en": "Dry Fruits",
+        "ta": "உலர் பழங்கள்"
+      },
+      "confirmed": false,
+      "order": 7
+    },
+    {
+      "id": "gift-boxes",
+      "division": "dates-nuts",
+      "name": {
+        "en": "Gift Boxes",
+        "ta": "பரிசுப் பெட்டிகள்"
+      },
+      "confirmed": false,
+      "order": 8
+    },
+    {
+      "id": "seasonal",
+      "division": "dates-nuts",
+      "name": {
+        "en": "Seasonal Collections",
+        "ta": "பருவகால தொகுப்புகள்"
+      },
+      "confirmed": false,
+      "order": 9
+    },
+    {
+      "id": "necklaces",
+      "division": "jewellery",
+      "name": {
+        "en": "Necklaces",
+        "ta": "நெக்லஸ்"
+      },
+      "confirmed": false,
+      "order": 1
+    },
+    {
+      "id": "earrings",
+      "division": "jewellery",
+      "name": {
+        "en": "Earrings",
+        "ta": "காதணிகள்"
+      },
+      "confirmed": false,
+      "order": 2
+    },
+    {
+      "id": "bangles",
+      "division": "jewellery",
+      "name": {
+        "en": "Bangles",
+        "ta": "வளையல்கள்"
+      },
+      "confirmed": false,
+      "order": 3
+    },
+    {
+      "id": "bracelets",
+      "division": "jewellery",
+      "name": {
+        "en": "Bracelets",
+        "ta": "பிரேஸ்லெட்"
+      },
+      "confirmed": false,
+      "order": 4
+    },
+    {
+      "id": "rings",
+      "division": "jewellery",
+      "name": {
+        "en": "Rings",
+        "ta": "மோதிரங்கள்"
+      },
+      "confirmed": false,
+      "order": 5
+    },
+    {
+      "id": "chains",
+      "division": "jewellery",
+      "name": {
+        "en": "Chains",
+        "ta": "சங்கிலிகள்"
+      },
+      "confirmed": false,
+      "order": 6
+    },
+    {
+      "id": "bridal-sets",
+      "division": "jewellery",
+      "name": {
+        "en": "Bridal Sets",
+        "ta": "மணப்பெண் செட்"
+      },
+      "confirmed": false,
+      "order": 7
+    },
+    {
+      "id": "traditional",
+      "division": "jewellery",
+      "name": {
+        "en": "Traditional Collection",
+        "ta": "பாரம்பரிய தொகுப்பு"
+      },
+      "confirmed": false,
+      "order": 8
+    },
+    {
+      "id": "modern",
+      "division": "jewellery",
+      "name": {
+        "en": "Modern Collection",
+        "ta": "நவீன தொகுப்பு"
+      },
+      "confirmed": false,
+      "order": 9
+    },
+    {
+      "id": "sarees",
+      "division": "ladies-collection",
+      "name": {
+        "en": "Sarees",
+        "ta": "புடவைகள்"
+      },
+      "confirmed": false,
+      "order": 1
+    },
+    {
+      "id": "kurtis",
+      "division": "ladies-collection",
+      "name": {
+        "en": "Kurtis",
+        "ta": "குர்திகள்"
+      },
+      "confirmed": false,
+      "order": 2
+    },
+    {
+      "id": "salwar",
+      "division": "ladies-collection",
+      "name": {
+        "en": "Salwar Collections",
+        "ta": "சல்வார் தொகுப்பு"
+      },
+      "confirmed": false,
+      "order": 3
+    },
+    {
+      "id": "traditional-wear",
+      "division": "ladies-collection",
+      "name": {
+        "en": "Traditional Wear",
+        "ta": "பாரம்பரிய உடைகள்"
+      },
+      "confirmed": false,
+      "order": 4
+    },
+    {
+      "id": "casual-wear",
+      "division": "ladies-collection",
+      "name": {
+        "en": "Casual Wear",
+        "ta": "சாதாரண உடைகள்"
+      },
+      "confirmed": false,
+      "order": 5
+    },
+    {
+      "id": "occasion-wear",
+      "division": "ladies-collection",
+      "name": {
+        "en": "Occasion Wear",
+        "ta": "விழா உடைகள்"
+      },
+      "confirmed": false,
+      "order": 6
+    },
+    {
+      "id": "handbags",
+      "division": "ladies-collection",
+      "name": {
+        "en": "Handbags",
+        "ta": "கைப்பைகள்"
+      },
+      "confirmed": false,
+      "order": 7
+    },
+    {
+      "id": "accessories",
+      "division": "ladies-collection",
+      "name": {
+        "en": "Fashion Accessories",
+        "ta": "ஃபேஷன் அணிகலன்கள்"
+      },
+      "confirmed": false,
+      "order": 8
+    }
+  ],
+  "products": [
+    {
+      "id": "sample-dates-box",
+      "sku": "SAMPLE-DATES-BOX",
+      "division": "dates-nuts",
+      "category": "dates",
+      "name": {
+        "en": "Dates Selection (Sample)",
+        "ta": "பேரீச்சை தேர்வு (மாதிரி)"
+      },
+      "description": {
+        "en": "Sample item for website testing only. Not a real product — the name, photo, sample price and details are placeholders until the business owner adds real products.",
+        "ta": "இணையதள சோதனைக்கான மாதிரிப் பொருள் மட்டுமே. இது உண்மையான பொருள் அல்ல — பெயர், படம், மாதிரி விலை மற்றும் விவரங்கள் உரிமையாளர் உண்மையான பொருட்களைச் சேர்க்கும் வரை இடம்பிடிப்புகள் மட்டுமே."
+      },
+      "images": [
+        "/images/divisions/dates-nuts-960.webp"
+      ],
+      "imageAlt": {
+        "en": "Dates Selection — sample image from the business poster",
+        "ta": "பேரீச்சை தேர்வு — விளம்பரப் படத்திலிருந்து மாதிரிப் படம்"
+      },
+      "weight": "250 g / 500 g (sample)",
+      "packaging": "Sealed pouch (sample)",
+      "material": "",
+      "plating": "",
+      "specifications": "",
+      "ingredients": "Sample — to be confirmed by owner",
+      "allergens": "Sample — to be confirmed by owner",
+      "sizes": [],
+      "colours": [],
+      "variants": [
+        {
+          "id": "sample-dates-box-250",
+          "label": {
+            "en": "250 g (sample)",
+            "ta": "250 கி (மாதிரி)"
+          },
+          "sku": "",
+          "priceINR": 350,
+          "priceAED": 16,
+          "availability": "in_stock"
+        },
+        {
+          "id": "sample-dates-box-500",
+          "label": {
+            "en": "500 g (sample)",
+            "ta": "500 கி (மாதிரி)"
+          },
+          "sku": "",
+          "priceINR": 650,
+          "priceAED": 30,
+          "availability": "in_stock"
+        }
+      ],
+      "priceINR": 350,
+      "priceAED": 16,
+      "availability": "in_stock",
+      "offer": {
+        "en": "",
+        "ta": ""
+      },
+      "featured": true,
+      "newArrival": false,
+      "status": "published",
+      "sample": true,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": "sample-almonds",
+      "sku": "SAMPLE-ALMONDS",
+      "division": "dates-nuts",
+      "category": "almonds",
+      "name": {
+        "en": "Almonds (Sample)",
+        "ta": "பாதாம் (மாதிரி)"
+      },
+      "description": {
+        "en": "Sample item for website testing only. Not a real product — the name, photo, sample price and details are placeholders until the business owner adds real products.",
+        "ta": "இணையதள சோதனைக்கான மாதிரிப் பொருள் மட்டுமே. இது உண்மையான பொருள் அல்ல — பெயர், படம், மாதிரி விலை மற்றும் விவரங்கள் உரிமையாளர் உண்மையான பொருட்களைச் சேர்க்கும் வரை இடம்பிடிப்புகள் மட்டுமே."
+      },
+      "images": [
+        "/images/divisions/dates-nuts-960.webp"
+      ],
+      "imageAlt": {
+        "en": "Almonds — sample image from the business poster",
+        "ta": "பாதாம் — விளம்பரப் படத்திலிருந்து மாதிரிப் படம்"
+      },
+      "weight": "250 g / 500 g (sample)",
+      "packaging": "Sealed pouch (sample)",
+      "material": "",
+      "plating": "",
+      "specifications": "",
+      "ingredients": "Sample — to be confirmed by owner",
+      "allergens": "Sample — to be confirmed by owner",
+      "sizes": [],
+      "colours": [],
+      "variants": [
+        {
+          "id": "sample-almonds-250",
+          "label": {
+            "en": "250 g (sample)",
+            "ta": "250 கி (மாதிரி)"
+          },
+          "sku": "",
+          "priceINR": 400,
+          "priceAED": 18,
+          "availability": "in_stock"
+        },
+        {
+          "id": "sample-almonds-500",
+          "label": {
+            "en": "500 g (sample)",
+            "ta": "500 கி (மாதிரி)"
+          },
+          "sku": "",
+          "priceINR": 750,
+          "priceAED": 34,
+          "availability": "in_stock"
+        }
+      ],
+      "priceINR": 400,
+      "priceAED": 18,
+      "availability": "in_stock",
+      "offer": {
+        "en": "",
+        "ta": ""
+      },
+      "featured": false,
+      "newArrival": false,
+      "status": "published",
+      "sample": true,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": "sample-pistachios",
+      "sku": "SAMPLE-PISTACHIOS",
+      "division": "dates-nuts",
+      "category": "pistachios",
+      "name": {
+        "en": "Pistachios (Sample)",
+        "ta": "பிஸ்தா (மாதிரி)"
+      },
+      "description": {
+        "en": "Sample item for website testing only. Not a real product — the name, photo, sample price and details are placeholders until the business owner adds real products.",
+        "ta": "இணையதள சோதனைக்கான மாதிரிப் பொருள் மட்டுமே. இது உண்மையான பொருள் அல்ல — பெயர், படம், மாதிரி விலை மற்றும் விவரங்கள் உரிமையாளர் உண்மையான பொருட்களைச் சேர்க்கும் வரை இடம்பிடிப்புகள் மட்டுமே."
+      },
+      "images": [
+        "/images/divisions/dates-nuts-960.webp"
+      ],
+      "imageAlt": {
+        "en": "Pistachios — sample image from the business poster",
+        "ta": "பிஸ்தா — விளம்பரப் படத்திலிருந்து மாதிரிப் படம்"
+      },
+      "weight": "250 g / 500 g (sample)",
+      "packaging": "Sealed pouch (sample)",
+      "material": "",
+      "plating": "",
+      "specifications": "",
+      "ingredients": "Sample — to be confirmed by owner",
+      "allergens": "Sample — to be confirmed by owner",
+      "sizes": [],
+      "colours": [],
+      "variants": [
+        {
+          "id": "sample-pistachios-250",
+          "label": {
+            "en": "250 g (sample)",
+            "ta": "250 கி (மாதிரி)"
+          },
+          "sku": "",
+          "priceINR": 550,
+          "priceAED": 25,
+          "availability": "in_stock"
+        },
+        {
+          "id": "sample-pistachios-500",
+          "label": {
+            "en": "500 g (sample)",
+            "ta": "500 கி (மாதிரி)"
+          },
+          "sku": "",
+          "priceINR": 1050,
+          "priceAED": 48,
+          "availability": "in_stock"
+        }
+      ],
+      "priceINR": 550,
+      "priceAED": 25,
+      "availability": "in_stock",
+      "offer": {
+        "en": "",
+        "ta": ""
+      },
+      "featured": false,
+      "newArrival": true,
+      "status": "published",
+      "sample": true,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": "sample-cashews",
+      "sku": "SAMPLE-CASHEWS",
+      "division": "dates-nuts",
+      "category": "cashews",
+      "name": {
+        "en": "Cashews (Sample)",
+        "ta": "முந்திரி (மாதிரி)"
+      },
+      "description": {
+        "en": "Sample item for website testing only. Not a real product — the name, photo, sample price and details are placeholders until the business owner adds real products.",
+        "ta": "இணையதள சோதனைக்கான மாதிரிப் பொருள் மட்டுமே. இது உண்மையான பொருள் அல்ல — பெயர், படம், மாதிரி விலை மற்றும் விவரங்கள் உரிமையாளர் உண்மையான பொருட்களைச் சேர்க்கும் வரை இடம்பிடிப்புகள் மட்டுமே."
+      },
+      "images": [
+        "/images/divisions/dates-nuts-960.webp"
+      ],
+      "imageAlt": {
+        "en": "Cashews — sample image from the business poster",
+        "ta": "முந்திரி — விளம்பரப் படத்திலிருந்து மாதிரிப் படம்"
+      },
+      "weight": "250 g / 500 g (sample)",
+      "packaging": "Sealed pouch (sample)",
+      "material": "",
+      "plating": "",
+      "specifications": "",
+      "ingredients": "Sample — to be confirmed by owner",
+      "allergens": "Sample — to be confirmed by owner",
+      "sizes": [],
+      "colours": [],
+      "variants": [
+        {
+          "id": "sample-cashews-250",
+          "label": {
+            "en": "250 g (sample)",
+            "ta": "250 கி (மாதிரி)"
+          },
+          "sku": "",
+          "priceINR": 450,
+          "priceAED": 20,
+          "availability": "in_stock"
+        },
+        {
+          "id": "sample-cashews-500",
+          "label": {
+            "en": "500 g (sample)",
+            "ta": "500 கி (மாதிரி)"
+          },
+          "sku": "",
+          "priceINR": 850,
+          "priceAED": 38,
+          "availability": "in_stock"
+        }
+      ],
+      "priceINR": 450,
+      "priceAED": 20,
+      "availability": "low_stock",
+      "offer": {
+        "en": "",
+        "ta": ""
+      },
+      "featured": false,
+      "newArrival": false,
+      "status": "published",
+      "sample": true,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": "sample-walnuts",
+      "sku": "SAMPLE-WALNUTS",
+      "division": "dates-nuts",
+      "category": "walnuts",
+      "name": {
+        "en": "Walnuts (Sample)",
+        "ta": "வால்நட் (மாதிரி)"
+      },
+      "description": {
+        "en": "Sample item for website testing only. Not a real product — the name, photo, sample price and details are placeholders until the business owner adds real products.",
+        "ta": "இணையதள சோதனைக்கான மாதிரிப் பொருள் மட்டுமே. இது உண்மையான பொருள் அல்ல — பெயர், படம், மாதிரி விலை மற்றும் விவரங்கள் உரிமையாளர் உண்மையான பொருட்களைச் சேர்க்கும் வரை இடம்பிடிப்புகள் மட்டுமே."
+      },
+      "images": [
+        "/images/divisions/dates-nuts-960.webp"
+      ],
+      "imageAlt": {
+        "en": "Walnuts — sample image from the business poster",
+        "ta": "வால்நட் — விளம்பரப் படத்திலிருந்து மாதிரிப் படம்"
+      },
+      "weight": "250 g / 500 g (sample)",
+      "packaging": "Sealed pouch (sample)",
+      "material": "",
+      "plating": "",
+      "specifications": "",
+      "ingredients": "Sample — to be confirmed by owner",
+      "allergens": "Sample — to be confirmed by owner",
+      "sizes": [],
+      "colours": [],
+      "variants": [
+        {
+          "id": "sample-walnuts-250",
+          "label": {
+            "en": "250 g (sample)",
+            "ta": "250 கி (மாதிரி)"
+          },
+          "sku": "",
+          "priceINR": 500,
+          "priceAED": 22,
+          "availability": "in_stock"
+        },
+        {
+          "id": "sample-walnuts-500",
+          "label": {
+            "en": "500 g (sample)",
+            "ta": "500 கி (மாதிரி)"
+          },
+          "sku": "",
+          "priceINR": 950,
+          "priceAED": 42,
+          "availability": "in_stock"
+        }
+      ],
+      "priceINR": 500,
+      "priceAED": 22,
+      "availability": "in_stock",
+      "offer": {
+        "en": "",
+        "ta": ""
+      },
+      "featured": false,
+      "newArrival": false,
+      "status": "published",
+      "sample": true,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": "sample-mixed-nuts",
+      "sku": "SAMPLE-MIXED-NUTS",
+      "division": "dates-nuts",
+      "category": "mixed-nuts",
+      "name": {
+        "en": "Mixed Nuts (Sample)",
+        "ta": "கலப்பு பருப்புகள் (மாதிரி)"
+      },
+      "description": {
+        "en": "Sample item for website testing only. Not a real product — the name, photo, sample price and details are placeholders until the business owner adds real products.",
+        "ta": "இணையதள சோதனைக்கான மாதிரிப் பொருள் மட்டுமே. இது உண்மையான பொருள் அல்ல — பெயர், படம், மாதிரி விலை மற்றும் விவரங்கள் உரிமையாளர் உண்மையான பொருட்களைச் சேர்க்கும் வரை இடம்பிடிப்புகள் மட்டுமே."
+      },
+      "images": [
+        "/images/divisions/dates-nuts-960.webp"
+      ],
+      "imageAlt": {
+        "en": "Mixed Nuts — sample image from the business poster",
+        "ta": "கலப்பு பருப்புகள் — விளம்பரப் படத்திலிருந்து மாதிரிப் படம்"
+      },
+      "weight": "250 g / 500 g (sample)",
+      "packaging": "Sealed pouch (sample)",
+      "material": "",
+      "plating": "",
+      "specifications": "",
+      "ingredients": "Sample — to be confirmed by owner",
+      "allergens": "Sample — to be confirmed by owner",
+      "sizes": [],
+      "colours": [],
+      "variants": [
+        {
+          "id": "sample-mixed-nuts-250",
+          "label": {
+            "en": "250 g (sample)",
+            "ta": "250 கி (மாதிரி)"
+          },
+          "sku": "",
+          "priceINR": 480,
+          "priceAED": 21,
+          "availability": "in_stock"
+        },
+        {
+          "id": "sample-mixed-nuts-500",
+          "label": {
+            "en": "500 g (sample)",
+            "ta": "500 கி (மாதிரி)"
+          },
+          "sku": "",
+          "priceINR": 910,
+          "priceAED": 40,
+          "availability": "in_stock"
+        }
+      ],
+      "priceINR": 480,
+      "priceAED": 21,
+      "availability": "in_stock",
+      "offer": {
+        "en": "Sample offer: 10% off",
+        "ta": "மாதிரி சலுகை: 10% தள்ளுபடி"
+      },
+      "featured": false,
+      "newArrival": false,
+      "status": "published",
+      "sample": true,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": "sample-dry-fruits",
+      "sku": "SAMPLE-DRY-FRUITS",
+      "division": "dates-nuts",
+      "category": "dry-fruits",
+      "name": {
+        "en": "Dry Fruits Mix (Sample)",
+        "ta": "உலர் பழக் கலவை (மாதிரி)"
+      },
+      "description": {
+        "en": "Sample item for website testing only. Not a real product — the name, photo, sample price and details are placeholders until the business owner adds real products.",
+        "ta": "இணையதள சோதனைக்கான மாதிரிப் பொருள் மட்டுமே. இது உண்மையான பொருள் அல்ல — பெயர், படம், மாதிரி விலை மற்றும் விவரங்கள் உரிமையாளர் உண்மையான பொருட்களைச் சேர்க்கும் வரை இடம்பிடிப்புகள் மட்டுமே."
+      },
+      "images": [
+        "/images/divisions/dates-nuts-960.webp"
+      ],
+      "imageAlt": {
+        "en": "Dry Fruits Mix — sample image from the business poster",
+        "ta": "உலர் பழக் கலவை — விளம்பரப் படத்திலிருந்து மாதிரிப் படம்"
+      },
+      "weight": "250 g / 500 g (sample)",
+      "packaging": "Sealed pouch (sample)",
+      "material": "",
+      "plating": "",
+      "specifications": "",
+      "ingredients": "Sample — to be confirmed by owner",
+      "allergens": "Sample — to be confirmed by owner",
+      "sizes": [],
+      "colours": [],
+      "variants": [
+        {
+          "id": "sample-dry-fruits-250",
+          "label": {
+            "en": "250 g (sample)",
+            "ta": "250 கி (மாதிரி)"
+          },
+          "sku": "",
+          "priceINR": 420,
+          "priceAED": 19,
+          "availability": "in_stock"
+        },
+        {
+          "id": "sample-dry-fruits-500",
+          "label": {
+            "en": "500 g (sample)",
+            "ta": "500 கி (மாதிரி)"
+          },
+          "sku": "",
+          "priceINR": 790,
+          "priceAED": 36,
+          "availability": "in_stock"
+        }
+      ],
+      "priceINR": 420,
+      "priceAED": 19,
+      "availability": "in_stock",
+      "offer": {
+        "en": "",
+        "ta": ""
+      },
+      "featured": false,
+      "newArrival": false,
+      "status": "published",
+      "sample": true,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": "sample-gift-box",
+      "sku": "SAMPLE-GIFT-BOX",
+      "division": "dates-nuts",
+      "category": "gift-boxes",
+      "name": {
+        "en": "Festive Gift Box (Sample)",
+        "ta": "பண்டிகை பரிசுப் பெட்டி (மாதிரி)"
+      },
+      "description": {
+        "en": "Sample item for website testing only. Not a real product — the name, photo, sample price and details are placeholders until the business owner adds real products.",
+        "ta": "இணையதள சோதனைக்கான மாதிரிப் பொருள் மட்டுமே. இது உண்மையான பொருள் அல்ல — பெயர், படம், மாதிரி விலை மற்றும் விவரங்கள் உரிமையாளர் உண்மையான பொருட்களைச் சேர்க்கும் வரை இடம்பிடிப்புகள் மட்டுமே."
+      },
+      "images": [
+        "/images/divisions/dates-nuts-960.webp"
+      ],
+      "imageAlt": {
+        "en": "Festive Gift Box — sample image from the business poster",
+        "ta": "பண்டிகை பரிசுப் பெட்டி — விளம்பரப் படத்திலிருந்து மாதிரிப் படம்"
+      },
+      "weight": "1 kg (sample)",
+      "packaging": "Gift box (sample)",
+      "material": "",
+      "plating": "",
+      "specifications": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": [],
+      "colours": [],
+      "variants": [],
+      "priceINR": 1500,
+      "priceAED": 65,
+      "availability": "in_stock",
+      "offer": {
+        "en": "",
+        "ta": ""
+      },
+      "featured": true,
+      "newArrival": false,
+      "status": "published",
+      "sample": true,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": "sample-seasonal",
+      "sku": "SAMPLE-SEASONAL",
+      "division": "dates-nuts",
+      "category": "seasonal",
+      "name": {
+        "en": "Ramadan Special Box (Sample)",
+        "ta": "ரமலான் சிறப்புப் பெட்டி (மாதிரி)"
+      },
+      "description": {
+        "en": "Sample item for website testing only. Not a real product — the name, photo, sample price and details are placeholders until the business owner adds real products.",
+        "ta": "இணையதள சோதனைக்கான மாதிரிப் பொருள் மட்டுமே. இது உண்மையான பொருள் அல்ல — பெயர், படம், மாதிரி விலை மற்றும் விவரங்கள் உரிமையாளர் உண்மையான பொருட்களைச் சேர்க்கும் வரை இடம்பிடிப்புகள் மட்டுமே."
+      },
+      "images": [
+        "/images/divisions/dates-nuts-960.webp"
+      ],
+      "imageAlt": {
+        "en": "Ramadan Special Box — sample image from the business poster",
+        "ta": "ரமலான் சிறப்புப் பெட்டி — விளம்பரப் படத்திலிருந்து மாதிரிப் படம்"
+      },
+      "weight": "",
+      "packaging": "",
+      "material": "",
+      "plating": "",
+      "specifications": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": [],
+      "colours": [],
+      "variants": [],
+      "priceINR": null,
+      "priceAED": null,
+      "availability": "on_request",
+      "offer": {
+        "en": "",
+        "ta": ""
+      },
+      "featured": false,
+      "newArrival": false,
+      "status": "published",
+      "sample": true,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": "sample-necklace",
+      "sku": "SAMPLE-NECKLACE",
+      "division": "jewellery",
+      "category": "necklaces",
+      "name": {
+        "en": "Necklace Set (Sample)",
+        "ta": "நெக்லஸ் செட் (மாதிரி)"
+      },
+      "description": {
+        "en": "Sample item for website testing only. Not a real product — the name, photo, sample price and details are placeholders until the business owner adds real products.",
+        "ta": "இணையதள சோதனைக்கான மாதிரிப் பொருள் மட்டுமே. இது உண்மையான பொருள் அல்ல — பெயர், படம், மாதிரி விலை மற்றும் விவரங்கள் உரிமையாளர் உண்மையான பொருட்களைச் சேர்க்கும் வரை இடம்பிடிப்புகள் மட்டுமே."
+      },
+      "images": [
+        "/images/divisions/jewellery-960.webp"
+      ],
+      "imageAlt": {
+        "en": "Necklace Set — sample image from the business poster",
+        "ta": "நெக்லஸ் செட் — விளம்பரப் படத்திலிருந்து மாதிரிப் படம்"
+      },
+      "weight": "Sample — to be confirmed by owner",
+      "packaging": "",
+      "material": "One gram gold plated (not solid gold) — sample",
+      "plating": "Sample — to be confirmed by owner",
+      "specifications": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": [],
+      "colours": [],
+      "variants": [],
+      "priceINR": 1200,
+      "priceAED": null,
+      "availability": "in_stock",
+      "offer": {
+        "en": "",
+        "ta": ""
+      },
+      "featured": true,
+      "newArrival": false,
+      "status": "published",
+      "sample": true,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": "sample-earrings",
+      "sku": "SAMPLE-EARRINGS",
+      "division": "jewellery",
+      "category": "earrings",
+      "name": {
+        "en": "Jhumka Earrings (Sample)",
+        "ta": "ஜிமிக்கி காதணிகள் (மாதிரி)"
+      },
+      "description": {
+        "en": "Sample item for website testing only. Not a real product — the name, photo, sample price and details are placeholders until the business owner adds real products.",
+        "ta": "இணையதள சோதனைக்கான மாதிரிப் பொருள் மட்டுமே. இது உண்மையான பொருள் அல்ல — பெயர், படம், மாதிரி விலை மற்றும் விவரங்கள் உரிமையாளர் உண்மையான பொருட்களைச் சேர்க்கும் வரை இடம்பிடிப்புகள் மட்டுமே."
+      },
+      "images": [
+        "/images/divisions/jewellery-960.webp"
+      ],
+      "imageAlt": {
+        "en": "Jhumka Earrings — sample image from the business poster",
+        "ta": "ஜிமிக்கி காதணிகள் — விளம்பரப் படத்திலிருந்து மாதிரிப் படம்"
+      },
+      "weight": "Sample — to be confirmed by owner",
+      "packaging": "",
+      "material": "One gram gold plated (not solid gold) — sample",
+      "plating": "Sample — to be confirmed by owner",
+      "specifications": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": [],
+      "colours": [],
+      "variants": [],
+      "priceINR": 450,
+      "priceAED": null,
+      "availability": "in_stock",
+      "offer": {
+        "en": "",
+        "ta": ""
+      },
+      "featured": false,
+      "newArrival": true,
+      "status": "published",
+      "sample": true,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": "sample-bangles",
+      "sku": "SAMPLE-BANGLES",
+      "division": "jewellery",
+      "category": "bangles",
+      "name": {
+        "en": "Bangles Set (Sample)",
+        "ta": "வளையல் செட் (மாதிரி)"
+      },
+      "description": {
+        "en": "Sample item for website testing only. Not a real product — the name, photo, sample price and details are placeholders until the business owner adds real products.",
+        "ta": "இணையதள சோதனைக்கான மாதிரிப் பொருள் மட்டுமே. இது உண்மையான பொருள் அல்ல — பெயர், படம், மாதிரி விலை மற்றும் விவரங்கள் உரிமையாளர் உண்மையான பொருட்களைச் சேர்க்கும் வரை இடம்பிடிப்புகள் மட்டுமே."
+      },
+      "images": [
+        "/images/divisions/jewellery-960.webp"
+      ],
+      "imageAlt": {
+        "en": "Bangles Set — sample image from the business poster",
+        "ta": "வளையல் செட் — விளம்பரப் படத்திலிருந்து மாதிரிப் படம்"
+      },
+      "weight": "Sample — to be confirmed by owner",
+      "packaging": "",
+      "material": "One gram gold plated (not solid gold) — sample",
+      "plating": "Sample — to be confirmed by owner",
+      "specifications": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": [
+        "2.4",
+        "2.6",
+        "2.8"
+      ],
+      "colours": [],
+      "variants": [],
+      "priceINR": 800,
+      "priceAED": null,
+      "availability": "in_stock",
+      "offer": {
+        "en": "",
+        "ta": ""
+      },
+      "featured": false,
+      "newArrival": false,
+      "status": "published",
+      "sample": true,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": "sample-bracelet",
+      "sku": "SAMPLE-BRACELET",
+      "division": "jewellery",
+      "category": "bracelets",
+      "name": {
+        "en": "Bracelet (Sample)",
+        "ta": "பிரேஸ்லெட் (மாதிரி)"
+      },
+      "description": {
+        "en": "Sample item for website testing only. Not a real product — the name, photo, sample price and details are placeholders until the business owner adds real products.",
+        "ta": "இணையதள சோதனைக்கான மாதிரிப் பொருள் மட்டுமே. இது உண்மையான பொருள் அல்ல — பெயர், படம், மாதிரி விலை மற்றும் விவரங்கள் உரிமையாளர் உண்மையான பொருட்களைச் சேர்க்கும் வரை இடம்பிடிப்புகள் மட்டுமே."
+      },
+      "images": [
+        "/images/divisions/jewellery-960.webp"
+      ],
+      "imageAlt": {
+        "en": "Bracelet — sample image from the business poster",
+        "ta": "பிரேஸ்லெட் — விளம்பரப் படத்திலிருந்து மாதிரிப் படம்"
+      },
+      "weight": "Sample — to be confirmed by owner",
+      "packaging": "",
+      "material": "One gram gold plated (not solid gold) — sample",
+      "plating": "Sample — to be confirmed by owner",
+      "specifications": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": [],
+      "colours": [],
+      "variants": [],
+      "priceINR": 550,
+      "priceAED": null,
+      "availability": "in_stock",
+      "offer": {
+        "en": "",
+        "ta": ""
+      },
+      "featured": false,
+      "newArrival": false,
+      "status": "published",
+      "sample": true,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": "sample-bridal",
+      "sku": "SAMPLE-BRIDAL",
+      "division": "jewellery",
+      "category": "bridal-sets",
+      "name": {
+        "en": "Bridal Set (Sample)",
+        "ta": "மணப்பெண் செட் (மாதிரி)"
+      },
+      "description": {
+        "en": "Sample item for website testing only. Not a real product — the name, photo, sample price and details are placeholders until the business owner adds real products.",
+        "ta": "இணையதள சோதனைக்கான மாதிரிப் பொருள் மட்டுமே. இது உண்மையான பொருள் அல்ல — பெயர், படம், மாதிரி விலை மற்றும் விவரங்கள் உரிமையாளர் உண்மையான பொருட்களைச் சேர்க்கும் வரை இடம்பிடிப்புகள் மட்டுமே."
+      },
+      "images": [
+        "/images/divisions/jewellery-960.webp"
+      ],
+      "imageAlt": {
+        "en": "Bridal Set — sample image from the business poster",
+        "ta": "மணப்பெண் செட் — விளம்பரப் படத்திலிருந்து மாதிரிப் படம்"
+      },
+      "weight": "Sample — to be confirmed by owner",
+      "packaging": "",
+      "material": "One gram gold plated (not solid gold) — sample",
+      "plating": "Sample — to be confirmed by owner",
+      "specifications": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": [],
+      "colours": [],
+      "variants": [],
+      "priceINR": 3500,
+      "priceAED": null,
+      "availability": "on_request",
+      "offer": {
+        "en": "",
+        "ta": ""
+      },
+      "featured": true,
+      "newArrival": false,
+      "status": "published",
+      "sample": true,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": "sample-chain",
+      "sku": "SAMPLE-CHAIN",
+      "division": "jewellery",
+      "category": "chains",
+      "name": {
+        "en": "Chain (Sample)",
+        "ta": "சங்கிலி (மாதிரி)"
+      },
+      "description": {
+        "en": "Sample item for website testing only. Not a real product — the name, photo, sample price and details are placeholders until the business owner adds real products.",
+        "ta": "இணையதள சோதனைக்கான மாதிரிப் பொருள் மட்டுமே. இது உண்மையான பொருள் அல்ல — பெயர், படம், மாதிரி விலை மற்றும் விவரங்கள் உரிமையாளர் உண்மையான பொருட்களைச் சேர்க்கும் வரை இடம்பிடிப்புகள் மட்டுமே."
+      },
+      "images": [
+        "/images/divisions/jewellery-960.webp"
+      ],
+      "imageAlt": {
+        "en": "Chain — sample image from the business poster",
+        "ta": "சங்கிலி — விளம்பரப் படத்திலிருந்து மாதிரிப் படம்"
+      },
+      "weight": "Sample — to be confirmed by owner",
+      "packaging": "",
+      "material": "One gram gold plated (not solid gold) — sample",
+      "plating": "Sample — to be confirmed by owner",
+      "specifications": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": [],
+      "colours": [],
+      "variants": [],
+      "priceINR": 600,
+      "priceAED": null,
+      "availability": "in_stock",
+      "offer": {
+        "en": "",
+        "ta": ""
+      },
+      "featured": false,
+      "newArrival": false,
+      "status": "published",
+      "sample": true,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": "sample-ring",
+      "sku": "SAMPLE-RING",
+      "division": "jewellery",
+      "category": "rings",
+      "name": {
+        "en": "Ring (Sample)",
+        "ta": "மோதிரம் (மாதிரி)"
+      },
+      "description": {
+        "en": "Sample item for website testing only. Not a real product — the name, photo, sample price and details are placeholders until the business owner adds real products.",
+        "ta": "இணையதள சோதனைக்கான மாதிரிப் பொருள் மட்டுமே. இது உண்மையான பொருள் அல்ல — பெயர், படம், மாதிரி விலை மற்றும் விவரங்கள் உரிமையாளர் உண்மையான பொருட்களைச் சேர்க்கும் வரை இடம்பிடிப்புகள் மட்டுமே."
+      },
+      "images": [
+        "/images/divisions/jewellery-960.webp"
+      ],
+      "imageAlt": {
+        "en": "Ring — sample image from the business poster",
+        "ta": "மோதிரம் — விளம்பரப் படத்திலிருந்து மாதிரிப் படம்"
+      },
+      "weight": "Sample — to be confirmed by owner",
+      "packaging": "",
+      "material": "One gram gold plated (not solid gold) — sample",
+      "plating": "Sample — to be confirmed by owner",
+      "specifications": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "colours": [],
+      "variants": [],
+      "priceINR": 300,
+      "priceAED": null,
+      "availability": "in_stock",
+      "offer": {
+        "en": "",
+        "ta": ""
+      },
+      "featured": false,
+      "newArrival": false,
+      "status": "published",
+      "sample": true,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": "sample-temple",
+      "sku": "SAMPLE-TEMPLE",
+      "division": "jewellery",
+      "category": "traditional",
+      "name": {
+        "en": "Temple Design Set (Sample)",
+        "ta": "கோயில் வடிவ செட் (மாதிரி)"
+      },
+      "description": {
+        "en": "Sample item for website testing only. Not a real product — the name, photo, sample price and details are placeholders until the business owner adds real products.",
+        "ta": "இணையதள சோதனைக்கான மாதிரிப் பொருள் மட்டுமே. இது உண்மையான பொருள் அல்ல — பெயர், படம், மாதிரி விலை மற்றும் விவரங்கள் உரிமையாளர் உண்மையான பொருட்களைச் சேர்க்கும் வரை இடம்பிடிப்புகள் மட்டுமே."
+      },
+      "images": [
+        "/images/divisions/jewellery-960.webp"
+      ],
+      "imageAlt": {
+        "en": "Temple Design Set — sample image from the business poster",
+        "ta": "கோயில் வடிவ செட் — விளம்பரப் படத்திலிருந்து மாதிரிப் படம்"
+      },
+      "weight": "Sample — to be confirmed by owner",
+      "packaging": "",
+      "material": "One gram gold plated (not solid gold) — sample",
+      "plating": "Sample — to be confirmed by owner",
+      "specifications": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": [],
+      "colours": [],
+      "variants": [],
+      "priceINR": 1800,
+      "priceAED": null,
+      "availability": "in_stock",
+      "offer": {
+        "en": "",
+        "ta": ""
+      },
+      "featured": false,
+      "newArrival": false,
+      "status": "published",
+      "sample": true,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": "sample-modern",
+      "sku": "SAMPLE-MODERN",
+      "division": "jewellery",
+      "category": "modern",
+      "name": {
+        "en": "Modern Pendant (Sample)",
+        "ta": "நவீன பதக்கம் (மாதிரி)"
+      },
+      "description": {
+        "en": "Sample item for website testing only. Not a real product — the name, photo, sample price and details are placeholders until the business owner adds real products.",
+        "ta": "இணையதள சோதனைக்கான மாதிரிப் பொருள் மட்டுமே. இது உண்மையான பொருள் அல்ல — பெயர், படம், மாதிரி விலை மற்றும் விவரங்கள் உரிமையாளர் உண்மையான பொருட்களைச் சேர்க்கும் வரை இடம்பிடிப்புகள் மட்டுமே."
+      },
+      "images": [
+        "/images/divisions/jewellery-960.webp"
+      ],
+      "imageAlt": {
+        "en": "Modern Pendant — sample image from the business poster",
+        "ta": "நவீன பதக்கம் — விளம்பரப் படத்திலிருந்து மாதிரிப் படம்"
+      },
+      "weight": "Sample — to be confirmed by owner",
+      "packaging": "",
+      "material": "One gram gold plated (not solid gold) — sample",
+      "plating": "Sample — to be confirmed by owner",
+      "specifications": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": [],
+      "colours": [],
+      "variants": [],
+      "priceINR": 400,
+      "priceAED": null,
+      "availability": "out_of_stock",
+      "offer": {
+        "en": "",
+        "ta": ""
+      },
+      "featured": false,
+      "newArrival": false,
+      "status": "published",
+      "sample": true,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": "sample-saree",
+      "sku": "SAMPLE-SAREE",
+      "division": "ladies-collection",
+      "category": "sarees",
+      "name": {
+        "en": "Silk-look Saree (Sample)",
+        "ta": "பட்டு போன்ற புடவை (மாதிரி)"
+      },
+      "description": {
+        "en": "Sample item for website testing only. Not a real product — the name, photo, sample price and details are placeholders until the business owner adds real products.",
+        "ta": "இணையதள சோதனைக்கான மாதிரிப் பொருள் மட்டுமே. இது உண்மையான பொருள் அல்ல — பெயர், படம், மாதிரி விலை மற்றும் விவரங்கள் உரிமையாளர் உண்மையான பொருட்களைச் சேர்க்கும் வரை இடம்பிடிப்புகள் மட்டுமே."
+      },
+      "images": [
+        "/images/divisions/ladies-collection-960.webp"
+      ],
+      "imageAlt": {
+        "en": "Silk-look Saree — sample image from the business poster",
+        "ta": "பட்டு போன்ற புடவை — விளம்பரப் படத்திலிருந்து மாதிரிப் படம்"
+      },
+      "weight": "",
+      "packaging": "",
+      "material": "Sample — to be confirmed by owner",
+      "plating": "",
+      "specifications": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": [],
+      "colours": [
+        "Pink",
+        "Blue",
+        "Green"
+      ],
+      "variants": [],
+      "priceINR": 1800,
+      "priceAED": null,
+      "availability": "in_stock",
+      "offer": {
+        "en": "",
+        "ta": ""
+      },
+      "featured": true,
+      "newArrival": false,
+      "status": "published",
+      "sample": true,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": "sample-kurti",
+      "sku": "SAMPLE-KURTI",
+      "division": "ladies-collection",
+      "category": "kurtis",
+      "name": {
+        "en": "Cotton Kurti (Sample)",
+        "ta": "பருத்தி குர்தி (மாதிரி)"
+      },
+      "description": {
+        "en": "Sample item for website testing only. Not a real product — the name, photo, sample price and details are placeholders until the business owner adds real products.",
+        "ta": "இணையதள சோதனைக்கான மாதிரிப் பொருள் மட்டுமே. இது உண்மையான பொருள் அல்ல — பெயர், படம், மாதிரி விலை மற்றும் விவரங்கள் உரிமையாளர் உண்மையான பொருட்களைச் சேர்க்கும் வரை இடம்பிடிப்புகள் மட்டுமே."
+      },
+      "images": [
+        "/images/divisions/ladies-collection-960.webp"
+      ],
+      "imageAlt": {
+        "en": "Cotton Kurti — sample image from the business poster",
+        "ta": "பருத்தி குர்தி — விளம்பரப் படத்திலிருந்து மாதிரிப் படம்"
+      },
+      "weight": "",
+      "packaging": "",
+      "material": "Sample — to be confirmed by owner",
+      "plating": "",
+      "specifications": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colours": [
+        "Maroon",
+        "Navy"
+      ],
+      "variants": [],
+      "priceINR": 650,
+      "priceAED": null,
+      "availability": "in_stock",
+      "offer": {
+        "en": "",
+        "ta": ""
+      },
+      "featured": false,
+      "newArrival": true,
+      "status": "published",
+      "sample": true,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": "sample-salwar",
+      "sku": "SAMPLE-SALWAR",
+      "division": "ladies-collection",
+      "category": "salwar",
+      "name": {
+        "en": "Salwar Set (Sample)",
+        "ta": "சல்வார் செட் (மாதிரி)"
+      },
+      "description": {
+        "en": "Sample item for website testing only. Not a real product — the name, photo, sample price and details are placeholders until the business owner adds real products.",
+        "ta": "இணையதள சோதனைக்கான மாதிரிப் பொருள் மட்டுமே. இது உண்மையான பொருள் அல்ல — பெயர், படம், மாதிரி விலை மற்றும் விவரங்கள் உரிமையாளர் உண்மையான பொருட்களைச் சேர்க்கும் வரை இடம்பிடிப்புகள் மட்டுமே."
+      },
+      "images": [
+        "/images/divisions/ladies-collection-960.webp"
+      ],
+      "imageAlt": {
+        "en": "Salwar Set — sample image from the business poster",
+        "ta": "சல்வார் செட் — விளம்பரப் படத்திலிருந்து மாதிரிப் படம்"
+      },
+      "weight": "",
+      "packaging": "",
+      "material": "Sample — to be confirmed by owner",
+      "plating": "",
+      "specifications": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "colours": [],
+      "variants": [],
+      "priceINR": 1200,
+      "priceAED": null,
+      "availability": "in_stock",
+      "offer": {
+        "en": "",
+        "ta": ""
+      },
+      "featured": false,
+      "newArrival": false,
+      "status": "published",
+      "sample": true,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": "sample-traditional",
+      "sku": "SAMPLE-TRADITIONAL",
+      "division": "ladies-collection",
+      "category": "traditional-wear",
+      "name": {
+        "en": "Pavadai Set (Sample)",
+        "ta": "பாவாடை செட் (மாதிரி)"
+      },
+      "description": {
+        "en": "Sample item for website testing only. Not a real product — the name, photo, sample price and details are placeholders until the business owner adds real products.",
+        "ta": "இணையதள சோதனைக்கான மாதிரிப் பொருள் மட்டுமே. இது உண்மையான பொருள் அல்ல — பெயர், படம், மாதிரி விலை மற்றும் விவரங்கள் உரிமையாளர் உண்மையான பொருட்களைச் சேர்க்கும் வரை இடம்பிடிப்புகள் மட்டுமே."
+      },
+      "images": [
+        "/images/divisions/ladies-collection-960.webp"
+      ],
+      "imageAlt": {
+        "en": "Pavadai Set — sample image from the business poster",
+        "ta": "பாவாடை செட் — விளம்பரப் படத்திலிருந்து மாதிரிப் படம்"
+      },
+      "weight": "",
+      "packaging": "",
+      "material": "Sample — to be confirmed by owner",
+      "plating": "",
+      "specifications": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "colours": [],
+      "variants": [],
+      "priceINR": 950,
+      "priceAED": null,
+      "availability": "in_stock",
+      "offer": {
+        "en": "",
+        "ta": ""
+      },
+      "featured": false,
+      "newArrival": false,
+      "status": "published",
+      "sample": true,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": "sample-casual",
+      "sku": "SAMPLE-CASUAL",
+      "division": "ladies-collection",
+      "category": "casual-wear",
+      "name": {
+        "en": "Casual Top (Sample)",
+        "ta": "சாதாரண மேலாடை (மாதிரி)"
+      },
+      "description": {
+        "en": "Sample item for website testing only. Not a real product — the name, photo, sample price and details are placeholders until the business owner adds real products.",
+        "ta": "இணையதள சோதனைக்கான மாதிரிப் பொருள் மட்டுமே. இது உண்மையான பொருள் அல்ல — பெயர், படம், மாதிரி விலை மற்றும் விவரங்கள் உரிமையாளர் உண்மையான பொருட்களைச் சேர்க்கும் வரை இடம்பிடிப்புகள் மட்டுமே."
+      },
+      "images": [
+        "/images/divisions/ladies-collection-960.webp"
+      ],
+      "imageAlt": {
+        "en": "Casual Top — sample image from the business poster",
+        "ta": "சாதாரண மேலாடை — விளம்பரப் படத்திலிருந்து மாதிரிப் படம்"
+      },
+      "weight": "",
+      "packaging": "",
+      "material": "Sample — to be confirmed by owner",
+      "plating": "",
+      "specifications": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colours": [],
+      "variants": [],
+      "priceINR": 450,
+      "priceAED": null,
+      "availability": "in_stock",
+      "offer": {
+        "en": "",
+        "ta": ""
+      },
+      "featured": false,
+      "newArrival": false,
+      "status": "published",
+      "sample": true,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": "sample-occasion",
+      "sku": "SAMPLE-OCCASION",
+      "division": "ladies-collection",
+      "category": "occasion-wear",
+      "name": {
+        "en": "Occasion Wear (Sample)",
+        "ta": "விழா உடை (மாதிரி)"
+      },
+      "description": {
+        "en": "Sample item for website testing only. Not a real product — the name, photo, sample price and details are placeholders until the business owner adds real products.",
+        "ta": "இணையதள சோதனைக்கான மாதிரிப் பொருள் மட்டுமே. இது உண்மையான பொருள் அல்ல — பெயர், படம், மாதிரி விலை மற்றும் விவரங்கள் உரிமையாளர் உண்மையான பொருட்களைச் சேர்க்கும் வரை இடம்பிடிப்புகள் மட்டுமே."
+      },
+      "images": [
+        "/images/divisions/ladies-collection-960.webp"
+      ],
+      "imageAlt": {
+        "en": "Occasion Wear — sample image from the business poster",
+        "ta": "விழா உடை — விளம்பரப் படத்திலிருந்து மாதிரிப் படம்"
+      },
+      "weight": "",
+      "packaging": "",
+      "material": "Sample — to be confirmed by owner",
+      "plating": "",
+      "specifications": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": [],
+      "colours": [],
+      "variants": [],
+      "priceINR": 2200,
+      "priceAED": null,
+      "availability": "in_stock",
+      "offer": {
+        "en": "",
+        "ta": ""
+      },
+      "featured": false,
+      "newArrival": true,
+      "status": "published",
+      "sample": true,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": "sample-handbag",
+      "sku": "SAMPLE-HANDBAG",
+      "division": "ladies-collection",
+      "category": "handbags",
+      "name": {
+        "en": "Handbag (Sample)",
+        "ta": "கைப்பை (மாதிரி)"
+      },
+      "description": {
+        "en": "Sample item for website testing only. Not a real product — the name, photo, sample price and details are placeholders until the business owner adds real products.",
+        "ta": "இணையதள சோதனைக்கான மாதிரிப் பொருள் மட்டுமே. இது உண்மையான பொருள் அல்ல — பெயர், படம், மாதிரி விலை மற்றும் விவரங்கள் உரிமையாளர் உண்மையான பொருட்களைச் சேர்க்கும் வரை இடம்பிடிப்புகள் மட்டுமே."
+      },
+      "images": [
+        "/images/divisions/ladies-collection-960.webp"
+      ],
+      "imageAlt": {
+        "en": "Handbag — sample image from the business poster",
+        "ta": "கைப்பை — விளம்பரப் படத்திலிருந்து மாதிரிப் படம்"
+      },
+      "weight": "",
+      "packaging": "",
+      "material": "Sample — to be confirmed by owner",
+      "plating": "",
+      "specifications": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": [],
+      "colours": [
+        "Teal",
+        "Tan"
+      ],
+      "variants": [],
+      "priceINR": 750,
+      "priceAED": null,
+      "availability": "in_stock",
+      "offer": {
+        "en": "",
+        "ta": ""
+      },
+      "featured": false,
+      "newArrival": false,
+      "status": "published",
+      "sample": true,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": "sample-accessory",
+      "sku": "SAMPLE-ACCESSORY",
+      "division": "ladies-collection",
+      "category": "accessories",
+      "name": {
+        "en": "Fashion Accessory (Sample)",
+        "ta": "ஃபேஷன் அணிகலன் (மாதிரி)"
+      },
+      "description": {
+        "en": "Sample item for website testing only. Not a real product — the name, photo, sample price and details are placeholders until the business owner adds real products.",
+        "ta": "இணையதள சோதனைக்கான மாதிரிப் பொருள் மட்டுமே. இது உண்மையான பொருள் அல்ல — பெயர், படம், மாதிரி விலை மற்றும் விவரங்கள் உரிமையாளர் உண்மையான பொருட்களைச் சேர்க்கும் வரை இடம்பிடிப்புகள் மட்டுமே."
+      },
+      "images": [
+        "/images/divisions/ladies-collection-960.webp"
+      ],
+      "imageAlt": {
+        "en": "Fashion Accessory — sample image from the business poster",
+        "ta": "ஃபேஷன் அணிகலன் — விளம்பரப் படத்திலிருந்து மாதிரிப் படம்"
+      },
+      "weight": "",
+      "packaging": "",
+      "material": "Sample — to be confirmed by owner",
+      "plating": "",
+      "specifications": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": [],
+      "colours": [],
+      "variants": [],
+      "priceINR": 250,
+      "priceAED": null,
+      "availability": "in_stock",
+      "offer": {
+        "en": "",
+        "ta": ""
+      },
+      "featured": false,
+      "newArrival": false,
+      "status": "published",
+      "sample": true,
+      "createdAt": "2026-12-09"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "how-enquire",
+      "division": "general",
+      "question": {
+        "en": "How do I send an enquiry?",
+        "ta": "விசாரணையை எப்படி அனுப்புவது?"
+      },
+      "answer": {
+        "en": "Fill in the enquiry form on the relevant page and press “Review & send on WhatsApp”. You will see the full message first, and nothing is sent until you press send in WhatsApp yourself. You can also copy the message or call the department directly.",
+        "ta": "தொடர்புடைய பக்கத்தில் விசாரணைப் படிவத்தை நிரப்பி “சரிபார்த்து வாட்ஸ்அப்பில் அனுப்பு” என்பதை அழுத்தவும். முழுச் செய்தியையும் முதலில் பார்ப்பீர்கள்; நீங்களே வாட்ஸ்அப்பில் அனுப்பு அழுத்தும் வரை எதுவும் அனுப்பப்படாது. செய்தியை நகலெடுக்கலாம் அல்லது நேரடியாக அழைக்கலாம்."
+      },
+      "published": true
+    },
+    {
+      "id": "prices",
+      "division": "general",
+      "question": {
+        "en": "Are prices and availability shown on the website final?",
+        "ta": "இணையதளத்தில் காட்டப்படும் விலை மற்றும் கிடைக்கும் நிலை இறுதியானதா?"
+      },
+      "answer": {
+        "en": "Prices, stock and service availability are always confirmed by our team when they reply to your enquiry. Where no price is shown, the item is “price on enquiry”.",
+        "ta": "விலை, இருப்பு மற்றும் சேவை கிடைக்கும் நிலை உங்கள் விசாரணைக்குப் பதிலளிக்கும்போது எங்கள் குழுவால் உறுதிப்படுத்தப்படும். விலை காட்டப்படாத இடங்களில் “விசாரணையில் விலை” என்று பொருள்."
+      },
+      "published": true
+    },
+    {
+      "id": "flight-booking",
+      "division": "air-travels",
+      "question": {
+        "en": "Can I book and pay for a flight ticket on this website?",
+        "ta": "இந்த இணையதளத்தில் விமான டிக்கெட்டை முன்பதிவு செய்து பணம் செலுத்த முடியுமா?"
+      },
+      "answer": {
+        "en": "Not online. The website collects your travel requirements as an enquiry. Our travel team will contact you with available options and a quotation. No booking is made and no payment is taken on this website.",
+        "ta": "இணையத்தில் இல்லை. இணையதளம் உங்கள் பயணத் தேவைகளை விசாரணையாகப் பெறுகிறது. எங்கள் பயணக் குழு கிடைக்கும் விருப்பங்கள் மற்றும் விலைப்பட்டியலுடன் உங்களைத் தொடர்பு கொள்ளும். இந்த இணையதளத்தில் முன்பதிவோ பணப் பரிமாற்றமோ செய்யப்படுவதில்லை."
+      },
+      "published": true
+    },
+    {
+      "id": "one-gram-gold",
+      "division": "jewellery",
+      "question": {
+        "en": "Is one gram gold jewellery made of solid gold?",
+        "ta": "ஒரு கிராம் தங்க நகைகள் சுத்த தங்கத்தால் ஆனவையா?"
+      },
+      "answer": {
+        "en": "No. One gram gold jewellery is gold-plated or gold-covered jewellery, not solid gold. The base material and plating details for each piece are listed on the product page once confirmed by the business.",
+        "ta": "இல்லை. ஒரு கிராம் தங்க நகைகள் தங்க முலாம் பூசப்பட்டவை; சுத்த தங்கம் அல்ல. ஒவ்வொரு நகையின் அடிப்படை உலோகம் மற்றும் முலாம் விவரங்கள் உறுதிசெய்யப்பட்டவுடன் பொருள் பக்கத்தில் குறிப்பிடப்படும்."
+      },
+      "published": true
+    },
+    {
+      "id": "massage-medical",
+      "division": "robotic-massage",
+      "question": {
+        "en": "Is the robotic massage a medical treatment?",
+        "ta": "ரோபோடிக் மசாஜ் ஒரு மருத்துவ சிகிச்சையா?"
+      },
+      "answer": {
+        "en": "No. Robotic massage sessions are offered for relaxation only and are not a medical treatment. If you are pregnant, have a medical condition, an injury or a pacemaker, please consult your doctor before using a massage chair.",
+        "ta": "இல்லை. ரோபோடிக் மசாஜ் அமர்வுகள் ஓய்வுக்காக மட்டுமே; இது மருத்துவ சிகிச்சை அல்ல. கர்ப்பமாக இருந்தால், உடல்நலக் குறைபாடு, காயம் அல்லது பேஸ்மேக்கர் இருந்தால், மசாஜ் நாற்காலியைப் பயன்படுத்தும் முன் மருத்துவரை அணுகவும்."
+      },
+      "published": true
+    },
+    {
+      "id": "appointment-confirmed",
+      "division": "robotic-massage",
+      "question": {
+        "en": "Is my appointment confirmed when I send the request?",
+        "ta": "கோரிக்கையை அனுப்பியதும் என் முன்பதிவு உறுதியாகிவிடுமா?"
+      },
+      "answer": {
+        "en": "No. Sending the form is a request only. Your appointment is confirmed only when our team replies to confirm the date and time.",
+        "ta": "இல்லை. படிவத்தை அனுப்புவது ஒரு கோரிக்கை மட்டுமே. எங்கள் குழு தேதி மற்றும் நேரத்தை உறுதிசெய்து பதிலளித்தால் மட்டுமே முன்பதிவு உறுதியாகும்."
+      },
+      "published": true
+    },
+    {
+      "id": "surprise-abroad",
+      "division": "surprise-happier",
+      "question": {
+        "en": "I live abroad. Can I arrange a surprise for my family in Pudukkottai District?",
+        "ta": "நான் வெளிநாட்டில் வசிக்கிறேன். புதுக்கோட்டை மாவட்டத்தில் உள்ள என் குடும்பத்திற்கு இன்ப அதிர்ச்சி ஏற்பாடு செய்ய முடியுமா?"
+      },
+      "answer": {
+        "en": "Yes, you can send a celebration enquiry using the Celebration Planner. Our team will contact you to discuss what can be arranged for your chosen date and location. Arrangements are confirmed only after that discussion.",
+        "ta": "ஆம், கொண்டாட்டத் திட்டமிடுபவர் மூலம் விசாரணையை அனுப்பலாம். நீங்கள் தேர்ந்தெடுத்த தேதி மற்றும் இடத்திற்கு என்ன ஏற்பாடு செய்ய முடியும் என்பதைப் பற்றி எங்கள் குழு உங்களைத் தொடர்பு கொள்ளும். அந்த உரையாடலுக்குப் பின்னரே ஏற்பாடுகள் உறுதியாகும்."
+      },
+      "published": true
+    },
+    {
+      "id": "data",
+      "division": "general",
+      "question": {
+        "en": "What happens to the details I enter?",
+        "ta": "நான் உள்ளிடும் விவரங்களுக்கு என்ன ஆகும்?"
+      },
+      "answer": {
+        "en": "Your details are placed into a WhatsApp message that you review and send yourself. A copy is stored on our local system only if you tick the consent box. See our Privacy Notice for details.",
+        "ta": "உங்கள் விவரங்கள் நீங்களே சரிபார்த்து அனுப்பும் வாட்ஸ்அப் செய்தியில் சேர்க்கப்படுகின்றன. ஒப்புதல் பெட்டியைத் தேர்வு செய்தால் மட்டுமே ஒரு நகல் எங்கள் உள்ளூர் அமைப்பில் சேமிக்கப்படும். விவரங்களுக்கு தனியுரிமை அறிவிப்பைப் பார்க்கவும்."
+      },
+      "published": true
+    }
+  ],
+  "hero": [
+    {
+      "id": "main",
+      "title": {
+        "en": "Your Trusted Partner for All Your Needs",
+        "ta": "உங்கள் அனைத்துத் தேவைகளுக்கும் நம்பகமான துணை"
+      },
+      "subtitle": {
+        "en": "One Group. Many Services. Endless Possibilities. Air travel, dates & nuts, one gram gold jewellery, robotic massage, ladies fashion and surprise celebrations — from all countries to Pudukkottai District.",
+        "ta": "ஒரே குழுமம். பல சேவைகள். எல்லையற்ற வாய்ப்புகள். விமானப் பயணம், பேரீச்சை & பருப்புகள், ஒரு கிராம் தங்க நகைகள், ரோபோடிக் மசாஜ், மகளிர் ஃபேஷன் மற்றும் இன்ப அதிர்ச்சிக் கொண்டாட்டங்கள் — அனைத்து நாடுகளிலிருந்தும் புதுக்கோட்டை மாவட்டத்திற்கு."
+      },
+      "image": "/images/divisions/world-landmarks-960.webp",
+      "imageAlt": {
+        "en": "World landmarks and travel imagery",
+        "ta": "உலகப் புகழ்பெற்ற இடங்கள் மற்றும் பயணக் காட்சிகள்"
+      },
+      "active": true
+    }
+  ],
+  "social": [
+    {
+      "id": "krm-youtube",
+      "platform": "youtube",
+      "name": "KRM YouTube Channel",
+      "url": ""
+    },
+    {
+      "id": "alangudi-makkale-youtube",
+      "platform": "youtube",
+      "name": "Alangudi Makkale YouTube Channel",
+      "url": ""
+    }
+  ],
+  "translations": {
+    "en": {},
+    "ta": {}
+  }
+}
